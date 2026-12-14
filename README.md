@@ -2,7 +2,7 @@
 
 A simple and practical Task Management System built using HTML, CSS, JavaScript, Spring Boot, and PostgreSQL.
 The project includes user authentication, task CRUD operations, and a clean UI.
-The main aim was to build a working full-stack project with proper backend flow and database integration.
+The main aim was to build a working full-stack project with proper backend flow and database integration..
 
 🚀 Tech Stack
 Frontend: HTML, CSS, JavaScript
